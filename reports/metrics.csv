@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1
+Linear SVM,0.7042,0.7159,0.7042,0.6903
+Random Forest,0.6962,0.7129,0.6962,0.6662
+Logistic Regression,0.6358,0.6699,0.6358,0.6075
+Naive Bayes,0.5433,0.5556,0.5433,0.4959

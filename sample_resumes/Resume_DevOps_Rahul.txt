@@ -1,0 +1,18 @@
+RAHUL VERMA
+DevOps Trainee | rahul.demo@example.com
+
+OBJECTIVE
+Looking for a DevOps internship to automate builds, deployments and cloud infrastructure.
+
+SKILLS
+Linux, Bash scripting, Docker, Kubernetes, AWS (EC2, S3), Jenkins, CI/CD, Git, GitHub Actions, Terraform, Python
+
+PROJECTS
+1. CI/CD Pipeline: Jenkins and GitHub Actions pipeline to build, test and deploy a Docker container to AWS EC2.
+2. Kubernetes Demo: Deployed a 3-service app on minikube with Docker and kubectl.
+
+EDUCATION
+B.Tech in Computer Science, 2022-2026, CGPA 7.7
+
+CERTIFICATIONS
+AWS Cloud Practitioner, Docker Foundations

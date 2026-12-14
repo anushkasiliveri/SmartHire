@@ -1,0 +1,18 @@
+KAVYA REDDY
+Java Developer | kavya.demo@example.com
+
+OBJECTIVE
+Seeking a software developer internship to work on backend systems using Java.
+
+SKILLS
+Java, Spring Boot, Hibernate, MySQL, SQL, REST API, Maven, JUnit, microservices, Git, Agile, Jira
+
+PROJECTS
+1. Library Management System: Java and Spring Boot with MySQL, CRUD REST APIs.
+2. Online Banking Application: Spring Boot microservices, JWT authentication, unit tests with JUnit.
+
+EDUCATION
+B.Tech in Computer Science, 2022-2026, CGPA 8.1
+
+CERTIFICATIONS
+Oracle Java SE Foundations, Spring Framework Basics

@@ -1,0 +1,19 @@
+PRIYA NAIR
+Data Science Enthusiast | priya.demo@example.com
+
+OBJECTIVE
+Aspiring data scientist seeking an AI/ML internship to apply machine learning and statistics to real problems.
+
+SKILLS
+Python, pandas, NumPy, scikit-learn, machine learning, deep learning, TensorFlow, SQL, statistics, data visualization (matplotlib, seaborn), Git, Jupyter
+
+PROJECTS
+1. House Price Prediction: Built regression models in Python using pandas and scikit-learn; improved R2 score to 0.87 with feature engineering.
+2. Sentiment Analysis of Tweets: NLP pipeline with TF-IDF and Logistic Regression, 89% accuracy.
+3. Customer Churn Dashboard: SQL queries and data visualization to find churn patterns.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, 2022-2026, CGPA 8.4
+
+CERTIFICATIONS
+Machine Learning Specialization (Coursera), Python for Data Science (NPTEL)

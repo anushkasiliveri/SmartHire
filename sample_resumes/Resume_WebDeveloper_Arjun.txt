@@ -1,0 +1,19 @@
+ARJUN MEHTA
+Front-End Developer | arjun.demo@example.com
+
+OBJECTIVE
+Web developer looking for an internship to build responsive and user-friendly applications.
+
+SKILLS
+HTML, CSS, JavaScript, TypeScript, React, Node.js, REST API, MongoDB, Git, GitHub, Tailwind CSS, Figma
+
+PROJECTS
+1. E-commerce Website: React front end with Node.js and MongoDB backend, REST APIs, cart and payment flow.
+2. Portfolio Website: Responsive HTML, CSS and JavaScript site hosted on GitHub Pages.
+3. Task Manager App: React with TypeScript and local API integration.
+
+EDUCATION
+B.Tech in Information Technology, 2022-2026, CGPA 7.9
+
+CERTIFICATIONS
+Full Stack Web Development (Udemy), JavaScript Algorithms (freeCodeCamp)

@@ -1,0 +1,183 @@
+{
+  "ACCOUNTANT": [
+    "excel",
+    "communication",
+    "testing"
+  ],
+  "ADVOCATE": [
+    "communication",
+    "excel",
+    "testing",
+    "networking"
+  ],
+  "AGRICULTURE": [
+    "communication",
+    "excel",
+    "testing",
+    "recruitment",
+    "statistics",
+    "data analysis"
+  ],
+  "APPAREL": [
+    "communication",
+    "excel",
+    "recruitment",
+    "testing"
+  ],
+  "ARTS": [
+    "communication",
+    "excel",
+    "testing",
+    "recruitment",
+    "networking"
+  ],
+  "AUTOMOBILE": [
+    "communication",
+    "excel",
+    "testing",
+    "data analysis",
+    "sql",
+    "statistics"
+  ],
+  "AVIATION": [
+    "communication",
+    "excel",
+    "testing",
+    "networking",
+    "recruitment"
+  ],
+  "BANKING": [
+    "communication",
+    "excel",
+    "recruitment",
+    "sql",
+    "testing"
+  ],
+  "BPO": [
+    "communication",
+    "excel",
+    "recruitment",
+    "sql",
+    "testing",
+    "networking"
+  ],
+  "BUSINESS-DEVELOPMENT": [
+    "communication",
+    "networking",
+    "excel",
+    "recruitment",
+    "testing"
+  ],
+  "CHEF": [
+    "communication",
+    "excel",
+    "recruitment"
+  ],
+  "CONSTRUCTION": [
+    "communication",
+    "excel",
+    "testing",
+    "networking"
+  ],
+  "CONSULTANT": [
+    "communication",
+    "excel",
+    "testing",
+    "networking",
+    "sql",
+    "html",
+    "linux",
+    "recruitment",
+    "agile"
+  ],
+  "DESIGNER": [
+    "communication",
+    "excel",
+    "html",
+    "testing",
+    "css",
+    "recruitment",
+    "networking"
+  ],
+  "DIGITAL-MEDIA": [
+    "communication",
+    "excel",
+    "html",
+    "testing",
+    "networking",
+    "css",
+    "recruitment",
+    "agile",
+    "sql",
+    "javascript"
+  ],
+  "ENGINEERING": [
+    "communication",
+    "testing",
+    "excel",
+    "c++",
+    "sql",
+    "statistics",
+    "agile",
+    "networking",
+    "java",
+    "html",
+    "linux",
+    "rest api"
+  ],
+  "FINANCE": [
+    "communication",
+    "excel",
+    "testing"
+  ],
+  "FITNESS": [
+    "communication",
+    "excel",
+    "testing",
+    "recruitment"
+  ],
+  "HEALTHCARE": [
+    "communication",
+    "excel",
+    "recruitment",
+    "testing",
+    "networking",
+    "statistics"
+  ],
+  "HR": [
+    "communication",
+    "recruitment",
+    "excel",
+    "testing",
+    "networking"
+  ],
+  "INFORMATION-TECHNOLOGY": [
+    "communication",
+    "networking",
+    "sql",
+    "testing",
+    "linux",
+    "excel",
+    "cybersecurity",
+    "html",
+    "data analysis",
+    "agile",
+    "java",
+    "css"
+  ],
+  "PUBLIC-RELATIONS": [
+    "communication",
+    "excel",
+    "networking",
+    "recruitment"
+  ],
+  "SALES": [
+    "communication",
+    "excel"
+  ],
+  "TEACHER": [
+    "communication",
+    "excel",
+    "testing"
+  ]
+}

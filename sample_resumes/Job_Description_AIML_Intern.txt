@@ -1,0 +1,16 @@
+AI/ML Intern
+
+We are looking for an AI/ML Intern to work on machine learning models for text and data analysis.
+
+Responsibilities
+- Clean and analyse data using Python, pandas and NumPy
+- Build and evaluate machine learning and deep learning models using scikit-learn and TensorFlow
+- Write SQL queries to extract data and create data visualizations
+- Apply NLP techniques for text classification
+- Use Git for version control and communicate findings to the team
+
+Requirements
+- Strong knowledge of Python and statistics
+- Experience with machine learning projects
+- Familiarity with SQL and Git
+- Good communication and teamwork

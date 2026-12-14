@@ -1,0 +1,18 @@
+VIKRAM SINGH
+QA Engineer | vikram.demo@example.com
+
+OBJECTIVE
+Software tester seeking an internship to ensure product quality through manual and automated testing.
+
+SKILLS
+Manual testing, Selenium, test cases, unit testing, JUnit, pytest, API testing, Postman, SQL, Jira, Agile, Python basics
+
+PROJECTS
+1. Automated Login Tests: Selenium with Python and pytest, 40 test cases, reports generated automatically.
+2. API Testing: Created Postman collections for a REST API and logged bugs in Jira.
+
+EDUCATION
+B.Sc Computer Science, 2022-2025
+
+CERTIFICATIONS
+ISTQB Foundation Level (in progress)
